@@ -1,1 +1,1 @@
-Diving Rules App - [Data Privacy](https://github.com/B3n-d1v3/Diving-Rules/wiki/Diving-Rules---Data-Privacy) - 2021
+[Diving Rules][https://github.com/B3n-d1v3/Diving-Rules/wiki/Diving-Rules-Mobile-Application]  - [Data Privacy](https://github.com/B3n-d1v3/Diving-Rules/wiki/Diving-Rules---Data-Privacy) - 2021
