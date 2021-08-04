@@ -1,1 +1,1 @@
-[Diving Rules](https://github.com/B3n-d1v3/Diving-Rules/wiki/Diving-Rules)  - [Data Privacy](https://github.com/B3n-d1v3/Diving-Rules/wiki/Diving-Rules---Data-Privacy) - 2021
+[Diving Rules](https://github.com/B3n-d1v3/Diving-Rules/wiki/Home)  - [Data Privacy](https://github.com/B3n-d1v3/Diving-Rules/wiki/Diving-Rules---Data-Privacy) - [Contact Us](https://github.com/B3n-d1v3/Diving-Rules/issues/new/choose)
